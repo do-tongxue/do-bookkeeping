@@ -21,3 +21,7 @@ npm run check
 ```
 
 许可证：MIT。
+
+如果觉得工具对你有帮助，可以请作者喝杯咖啡！
+
+<img src="./wechat-pay.jpg" alt="微信收款码" width="240">
